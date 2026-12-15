@@ -1,0 +1,13 @@
+# Audit both Public and Private datasets and check ML/DL ensemble outputs[cite: 16]
+python audit_models_and_datasets.py --dataset both --test-size 0.5[cite: 16]
+
+# Audit only the Private dataset and run the optional Fernet + SHA-256 check[cite: 16]
+python audit_models_and_datasets.py --dataset both --test-size 0.55 --check-fernet[cite: 16]
+
+# Run both datasets with side-by-side Raw vs. Cleaned comparison and CSV export[cite: 14]
+python evaluate_ensembles.py --dataset both --test-size 0.55 --compare-cleanup --export-cleaned[cite: 14]
+
+# Run with deduplication and anomaly filtering enabled[cite: 14]
+python evaluate_ensembles.py --dataset both --test-size 0.55 --deduplicate --clean-anomalies[cite: 14]
+
+
